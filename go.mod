@@ -6,7 +6,7 @@ toolchain go1.27.4
 
 require (
 	github.com/elazarl/goproxy v1.9.5
-	github.com/elazarl/goproxy/ext v0.0.0-20261112133026-c150a338c025
+	github.com/elazarl/goproxy/ext v0.0.0-20261130174921-fd0c145cdd6e
 )
 
 require (
